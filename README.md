@@ -1,6 +1,6 @@
 # Hi 👋 I'm Veeralakshmi
 
-🎓 2nd year B.Sc Computer Science (AI) Student  
+🎓 Final year B.Sc Computer Science (AI) Student  
 🤖 Interested in Artificial Intelligence & Machine Learning  
 💻 Learning Python, Machine Learning, Artificial intelligence & GitHub  
 🌱 Growing one repo at a time  
