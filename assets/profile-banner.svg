@@ -1,23 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="VEERALAKSHMI — Aspiring AI Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-label="Veeralakshmi — Aspiring AI Engineer, pink butterfly banner">
+  <title>Veeralakshmi — Aspiring AI Engineer</title>
+  <desc>A blush pink and white banner with animated name, flapping butterflies and floating hearts.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d19"/><stop offset=".58" stop-color="#171530"/><stop offset="1" stop-color="#211446"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#8056ff" stop-opacity=".52"/><stop offset="1" stop-color="#8056ff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#a5b4fc" stroke-opacity=".055"/></pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="998" height="258" rx="20"/></clipPath>
-    <clipPath id="typing"><rect x="320" y="76" width="360" height="65"><animate attributeName="width" values="0;30;60;90;120;150;180;210;240;270;300;330;360;360;0" keyTimes="0;.025;.05;.075;.1;.125;.15;.175;.2;.225;.25;.275;.3;.97;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8c4dc"/><stop offset=".42" stop-color="#fffafd"/><stop offset=".65" stop-color="#fff"/><stop offset="1" stop-color="#fac8de"/></linearGradient>
+    <radialGradient id="leftGlow"><stop stop-color="#ed86b3" stop-opacity=".56"/><stop offset="1" stop-color="#ed86b3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rightGlow"><stop stop-color="#eb98bd" stop-opacity=".60"/><stop offset="1" stop-color="#eb98bd" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="1" y2=".85"><stop stop-color="#a63c68"/><stop offset=".48" stop-color="#d54a87"><animate attributeName="stop-color" values="#d54a87;#e87da8;#d54a87" dur="5s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#9f2e60"/></linearGradient>
+    <linearGradient id="wingPaint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6fb"/><stop offset=".38" stop-color="#f7bdd9"/><stop offset=".78" stop-color="#ed78ab"/><stop offset="1" stop-color="#b94d84"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ee94ba" stop-opacity=".46"/><stop offset=".5" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#e97ead" stop-opacity=".40"/></linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="998" height="284" rx="22"/></clipPath>
+    <clipPath id="nameReveal"><rect x="267" y="83" width="466" height="73"><animate attributeName="width" values="0;39;78;117;156;195;234;273;312;351;390;429;466;466;0" keyTimes="0;.015;.03;.045;.06;.075;.09;.105;.12;.135;.15;.165;.18;.965;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <g id="heart"><path d="M0 8C-5 3-12-3-12-10C-12-18-2-20 0-12C3-20 12-18 12-10C12-3 5 3 0 8Z" fill="#df77a1"/></g>
+    <g id="sparkle" fill="#fff"><path d="M0-7Q1-1 7 0Q1 1 0 7Q-1 1-7 0Q-1-1 0-7Z"/></g>
+    <g id="wing" stroke="#b64d82" stroke-width=".85" stroke-linejoin="round">
+      <path d="M0 1C-13-30-39-36-41-15C-43 4-25 10-2 6Z" fill="url(#wingPaint)"/>
+      <path d="M-1 5C-24 3-35 16-25 28C-14 40-3 22 0 8Z" fill="url(#wingPaint)"/>
+      <path d="M-3 3Q-15-9-33-19M-4 5Q-20 1-34-5M-3 9Q-17 13-24 23" fill="none" stroke="#fdf0f8" stroke-width="1.5" stroke-linecap="round"/>
+      <g fill="#fff" stroke="none" opacity=".86"><circle cx="-34" cy="-15" r="2.4"/><circle cx="-29" cy="-20" r="1.9"/><circle cx="-24" cy="-23" r="1.35"/><circle cx="-25" cy="20" r="2"/><circle cx="-19" cy="26" r="1.4"/></g>
+    </g>
+    <g id="butterfly">
+      <g><animateTransform attributeName="transform" type="scale" values="1 1;.24 1;1 1" dur=".52s" repeatCount="indefinite"/><use xlink:href="#wing"/></g>
+      <g transform="scale(-1 1)"><g><animateTransform attributeName="transform" type="scale" values="1 1;.24 1;1 1" dur=".52s" repeatCount="indefinite"/><use xlink:href="#wing"/></g></g>
+      <path d="M0-12Q-3-7-2 8L0 15L2 8Q3-7 0-12Z" fill="#92365f"/>
+      <path d="M-1-8Q-5-18-10-20M1-8Q5-18 10-20" stroke="#92365f" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <circle cx="-10" cy="-20" r="1.4" fill="#92365f"/><circle cx="10" cy="-20" r="1.4" fill="#92365f"/>
+    </g>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1000" height="260" fill="url(#bg)"/><rect width="1000" height="260" fill="url(#grid)"/>
-    <ellipse cx="820" cy="80" rx="380" ry="265" fill="url(#glow)"/>
-    <path d="M760 260L1000 20M805 260L1000 65M850 260L1000 110" stroke="#a78bfa" stroke-opacity=".10" stroke-width="1" fill="none"/>
-    <rect x="24" y="24" width="952" height="212" rx="13" fill="none" stroke="#818cf8" stroke-opacity=".28"/>
-    <rect x="52" y="37" width="896" height="2" rx="1" fill="url(#accent)"/>
-    <circle cx="56" cy="57" r="3" fill="#38bdf8"/><circle cx="68" cy="57" r="3" fill="#818cf8"/><circle cx="80" cy="57" r="3" fill="#c084fc"/>
-    <text x="320" y="127" textLength="360" lengthAdjust="spacingAndGlyphs" font-family="'Courier New',monospace" font-size="49" font-weight="700" fill="#f8fafc" clip-path="url(#typing)">VEERALAKSHMI</text>
-    <rect x="684" y="88" width="3" height="46" rx="1.5" fill="#a78bfa"><animate attributeName="x" values="320;350;380;410;440;470;500;530;560;590;620;650;684;684;320" keyTimes="0;.025;.05;.075;.1;.125;.15;.175;.2;.225;.25;.275;.3;.97;1" calcMode="discrete" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.49;.5;.99;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
-    <text x="500" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#c4b5fd">Aspiring AI Engineer</text>
-    <text x="500" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" fill="#b7c6e1">LEARN · BUILD · INNOVATE</text>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="286" fill="url(#paper)"/>
+    <ellipse cx="36" cy="47" rx="380" ry="260" fill="url(#leftGlow)"/><ellipse cx="970" cy="244" rx="420" ry="290" fill="url(#rightGlow)"/>
+    <path d="M-35 206C120 102 165 274 342 213S688 228 1035 90V286H-35Z" fill="url(#wave)" opacity=".70"/>
+    <path d="M-10 245C145 159 195 302 356 245S720 282 1015 151" fill="none" stroke="#fff" stroke-width="2" opacity=".85"/>
+    <path d="M-10 225C145 139 195 282 356 225S720 262 1015 131" fill="none" stroke="#dd8eb1" stroke-width="1" opacity=".36"/>
+    <rect x="15" y="15" width="970" height="256" rx="17" fill="none" stroke="#fff" stroke-width="2" opacity=".86"/>
+    <rect x="23" y="23" width="954" height="240" rx="13" fill="none" stroke="#d67ca5" stroke-width=".85" opacity=".52"/>
+    <g fill="none" stroke="#d681ac" stroke-width="1.4" stroke-dasharray="2 7" stroke-linecap="round" opacity=".56">
+      <path d="M45 215C76 208 148 181 122 122C101 78 172 44 210 83"/><path d="M962 213C896 195 938 119 898 96C851 64 827 120 855 147"/>
+      <path d="M98 67C134 18 184 41 207 45"/><path d="M754 231C787 242 817 229 842 201"/>
+    </g>
+    <g opacity=".54" fill="#fff"><circle cx="73" cy="76" r="14"/><circle cx="931" cy="57" r="17"/><circle cx="151" cy="230" r="7"/><circle cx="834" cy="226" r="12"/><circle cx="870" cy="58" r="5"/><circle cx="91" cy="199" r="6"/></g>
+    <g opacity=".68"><use xlink:href="#sparkle" transform="translate(58 128) scale(1.1)"/><use xlink:href="#sparkle" transform="translate(923 175) scale(1.4)"/><use xlink:href="#sparkle" transform="translate(203 58) scale(.85)"/><use xlink:href="#sparkle" transform="translate(766 46) scale(.75)"/><use xlink:href="#sparkle" transform="translate(256 225) scale(.9)"/><use xlink:href="#sparkle" transform="translate(739 231) scale(.8)"/></g>
+    <g transform="translate(70 165)"><g opacity=".35"><animateTransform attributeName="transform" type="translate" values="0 0;7 -19;0 0" dur="4.8s" repeatCount="indefinite"/><use xlink:href="#heart" transform="rotate(-17) scale(.7)"/></g></g>
+    <g transform="translate(210 166)"><g opacity=".42"><animateTransform attributeName="transform" type="translate" values="0 0;-9 -14;0 0" dur="5.2s" repeatCount="indefinite"/><use xlink:href="#heart" transform="rotate(15) scale(.55)"/></g></g>
+    <g transform="translate(919 78)"><g opacity=".45"><animateTransform attributeName="transform" type="translate" values="0 0;12 -12;0 0" dur="4.1s" repeatCount="indefinite"/><use xlink:href="#heart" transform="rotate(20) scale(.68)"/></g></g>
+    <g transform="translate(799 170)"><g opacity=".35"><animateTransform attributeName="transform" type="translate" values="0 0;12 -18;0 0" dur="5.8s" repeatCount="indefinite"/><use xlink:href="#heart" transform="rotate(-12) scale(.5)"/></g></g>
+    <g transform="translate(146 107)"><animateMotion path="M0 0C-43-30 7-59 54-30S85 25 32 45S-34 35 0 0Z" dur="9s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="rotate(-18) scale(.94)"/></g>
+    <g transform="translate(94 220)"><animateMotion path="M0 0C25-30 68-28 77-61S15-75 8-43S-13-22 0 0Z" dur="11s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="rotate(22) scale(.45)"/></g>
+    <g transform="translate(864 102)"><animateMotion path="M0 0C-34-45 28-52 49-15S68 52 13 66S-42 30 0 0Z" dur="10s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="rotate(18) scale(1.03)"/></g>
+    <g transform="translate(818 220)"><animateMotion path="M0 0C-45-18-12-56 26-59S70-8 34 6S12 14 0 0Z" dur="8s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="rotate(-20) scale(.46)"/></g>
+    <g transform="translate(500 59)"><path d="M-84 0H-16M16 0H84" stroke="#d78cad" stroke-width="1"/><use xlink:href="#heart" transform="translate(0 3) scale(.64)"/></g>
+    <text x="267" y="139" textLength="466" lengthAdjust="spacingAndGlyphs" font-family="Georgia, 'Times New Roman', serif" font-size="55" font-weight="700" fill="url(#rose)" clip-path="url(#nameReveal)">VEERALAKSHMI</text>
+    <rect x="737" y="94" width="2.6" height="48" rx="1.3" fill="#c35486"><animate attributeName="x" values="267;306;345;384;423;462;501;540;579;618;657;696;737;737;267" keyTimes="0;.015;.03;.045;.06;.075;.09;.105;.12;.135;.15;.165;.18;.965;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.49;.5;.99;1" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/></rect>
+    <text x="500" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="1.3" fill="#8b3d60">Aspiring AI Engineer</text>
+    <text x="500" y="217" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="3" fill="#af6688">LEARN · BUILD · INNOVATE</text>
   </g>
-  <rect x="1" y="1" width="998" height="258" rx="20" fill="none" stroke="#303651"/>
+  <rect x="1" y="1" width="998" height="284" rx="22" fill="none" stroke="#e5a2c2" stroke-width="1.5"/>
 </svg>
