@@ -67,8 +67,10 @@ I'm **Veeralakshmi Prabhakaran**, a final-year B.Sc. Computer Science (Artificia
 ## 📊 GitHub Activity
 
 <div align="center">
-  <a href="https://github.com/veeralakshmi1231"><img width="48%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=veeralakshmi1231&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;hide_rank=true&amp;count_private=false" /></a>
-  <a href="https://github.com/veeralakshmi1231?tab=repositories"><img width="48%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeralakshmi1231&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" /></a>
+  <a href="https://github.com/veeralakshmi1231?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/Repositories-Explore-6366F1?style=for-the-badge&amp;logo=github" /></a>
+  <a href="#-featured-projects"><img alt="6 featured projects" src="https://img.shields.io/badge/Featured%20projects-6-0F766E?style=for-the-badge" /></a>
+  <a href="#-featured-projects"><img alt="4 demo links" src="https://img.shields.io/badge/Demo%20links-4-7C3AED?style=for-the-badge" /></a>
+  <p><sub>Portfolio snapshot · 26 Dec 2026</sub></p>
 </div>
 
 <div align="center">
