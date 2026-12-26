@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Veeralakshmi Prabhakaran — Aspiring AI Engineer" />
+  <img src="./assets/profile-banner.svg?v=632d089" width="100%" alt="Veeralakshmi Prabhakaran — Aspiring AI Engineer" />
   <h3>Aspiring AI Engineer · Machine Learning · Generative AI</h3>
   <p>B.Sc. Computer Science (Artificial Intelligence) · Madurai, India</p>
   <a href="https://www.linkedin.com/in/veeralakshmi-prabhakaran/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
