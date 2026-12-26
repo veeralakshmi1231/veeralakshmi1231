@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-label="Veeralakshmi — Aspiring AI Engineer, pink butterfly banner">
   <title>Veeralakshmi — Aspiring AI Engineer</title>
-  <desc>A blush pink and white banner with animated name, flapping butterflies and floating hearts.</desc>
+  <desc>A blush pink and white banner where a flying butterfly reveals the name in its wake, with flapping butterflies and floating hearts.</desc>
   <defs>
     <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8c4dc"/><stop offset=".42" stop-color="#fffafd"/><stop offset=".65" stop-color="#fff"/><stop offset="1" stop-color="#fac8de"/></linearGradient>
     <radialGradient id="leftGlow"><stop stop-color="#ed86b3" stop-opacity=".56"/><stop offset="1" stop-color="#ed86b3" stop-opacity="0"/></radialGradient>
@@ -9,7 +9,11 @@
     <linearGradient id="wingPaint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6fb"/><stop offset=".38" stop-color="#f7bdd9"/><stop offset=".78" stop-color="#ed78ab"/><stop offset="1" stop-color="#b94d84"/></linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ee94ba" stop-opacity=".46"/><stop offset=".5" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#e97ead" stop-opacity=".40"/></linearGradient>
     <clipPath id="card"><rect x="1" y="1" width="998" height="284" rx="22"/></clipPath>
-    <clipPath id="nameReveal"><rect x="267" y="83" width="466" height="73"><animate attributeName="width" values="0;39;78;117;156;195;234;273;312;351;390;429;466;466;0" keyTimes="0;.015;.03;.045;.06;.075;.09;.105;.12;.135;.15;.165;.18;.965;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <linearGradient id="revealBrush" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".94" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="nameReveal" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="267" y="78" width="466" height="82">
+      <rect x="267" y="78" width="466" height="82" fill="#000"/>
+      <rect x="207" y="78" width="560" height="82" fill="url(#revealBrush)"><animate attributeName="x" values="-320;-320;-293;-170;-50;70;207;207;207;-320" keyTimes="0;.08;.15;.25;.35;.45;.55;.72;.97;1" dur="10s" repeatCount="indefinite"/></rect>
+    </mask>
     <g id="heart"><path d="M0 8C-5 3-12-3-12-10C-12-18-2-20 0-12C3-20 12-18 12-10C12-3 5 3 0 8Z" fill="#df77a1"/></g>
     <g id="sparkle" fill="#fff"><path d="M0-7Q1-1 7 0Q1 1 0 7Q-1 1-7 0Q-1-1 0-7Z"/></g>
     <g id="wing" stroke="#b64d82" stroke-width=".85" stroke-linejoin="round">
@@ -49,8 +53,13 @@
     <g transform="translate(864 102)"><animateMotion path="M0 0C-34-45 28-52 49-15S68 52 13 66S-42 30 0 0Z" dur="10s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="rotate(18) scale(1.03)"/></g>
     <g transform="translate(818 220)"><animateMotion path="M0 0C-45-18-12-56 26-59S70-8 34 6S12 14 0 0Z" dur="8s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="rotate(-20) scale(.46)"/></g>
     <g transform="translate(500 59)"><path d="M-84 0H-16M16 0H84" stroke="#d78cad" stroke-width="1"/><use xlink:href="#heart" transform="translate(0 3) scale(.64)"/></g>
-    <text x="267" y="139" textLength="466" lengthAdjust="spacingAndGlyphs" font-family="Georgia, 'Times New Roman', serif" font-size="55" font-weight="700" fill="url(#rose)" clip-path="url(#nameReveal)">VEERALAKSHMI</text>
-    <rect x="737" y="94" width="2.6" height="48" rx="1.3" fill="#c35486"><animate attributeName="x" values="267;306;345;384;423;462;501;540;579;618;657;696;737;737;267" keyTimes="0;.015;.03;.045;.06;.075;.09;.105;.12;.135;.15;.165;.18;.965;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.49;.5;.99;1" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/></rect>
+    <text x="267" y="139" textLength="466" lengthAdjust="spacingAndGlyphs" font-family="Georgia, 'Times New Roman', serif" font-size="55" font-weight="700" fill="url(#rose)" mask="url(#nameReveal)">VEERALAKSHMI<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.92;.98;.995;1" dur="10s" repeatCount="indefinite"/></text>
+    <g opacity="0" transform="translate(785 117)">
+      <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;.05;.55;.65;.74;1" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="198 143;240 120;285 111;407 100;527 114;647 98;784 117;865 57;865 57" keyTimes="0;.08;.15;.25;.35;.45;.55;.72;1" dur="10s" repeatCount="indefinite"/>
+      <g fill="#dc75a4" opacity=".78"><circle cx="-35" cy="3" r="2.8"/><circle cx="-47" cy="-6" r="1.8"/><circle cx="-58" cy="6" r="1.2"/><path d="M-43 10l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#e996bb"/></g>
+      <g transform="rotate(66)"><g><animateTransform attributeName="transform" type="rotate" values="-12;9;-12" dur="1.7s" repeatCount="indefinite"/><use xlink:href="#butterfly" transform="scale(.76)"/></g></g>
+    </g>
     <text x="500" y="181" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="1.3" fill="#8b3d60">Aspiring AI Engineer</text>
     <text x="500" y="217" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="3" fill="#af6688">LEARN · BUILD · INNOVATE</text>
   </g>
